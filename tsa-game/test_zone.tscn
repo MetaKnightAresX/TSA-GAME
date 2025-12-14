@@ -1,0 +1,44 @@
+[gd_scene load_steps=4 format=3 uid="uid://yr0mnydpuln3"]
+
+[ext_resource type="PackedScene" uid="uid://bg03am7jq8hdv" path="res://Player.tscn" id="1_b2y35"]
+[ext_resource type="PackedScene" uid="uid://wg26jg3dqgri" path="res://wall.tscn" id="2_xxalw"]
+[ext_resource type="PackedScene" uid="uid://dtsrrtnrkyois" path="res://Slime Battle TEST.tscn" id="3_564yf"]
+
+[node name="Test Zone" type="Node2D"]
+
+[node name="Player" parent="." instance=ExtResource("1_b2y35")]
+position = Vector2(188, 259)
+
+[node name="SlimeIdle" parent="." instance=ExtResource("3_564yf")]
+position = Vector2(429, 216)
+
+[node name="Walls" type="Node2D" parent="."]
+
+[node name="Wall" parent="Walls" instance=ExtResource("2_xxalw")]
+position = Vector2(444, 65)
+
+[node name="Wall3" parent="Walls" instance=ExtResource("2_xxalw")]
+position = Vector2(740, 497)
+rotation = -1.60155
+scale = Vector2(2.46198, 1)
+
+[node name="Wall4" parent="Walls" instance=ExtResource("2_xxalw")]
+position = Vector2(408, 439)
+rotation = -1.60155
+scale = Vector2(0.964853, 1.62381)
+
+[node name="Wall2" parent="Walls" instance=ExtResource("2_xxalw")]
+position = Vector2(328, -240)
+scale = Vector2(13.9844, 0.25)
+
+[node name="Wall5" parent="Walls" instance=ExtResource("2_xxalw")]
+position = Vector2(356, 733)
+scale = Vector2(13.9844, 0.25)
+
+[node name="Wall6" parent="Walls" instance=ExtResource("2_xxalw")]
+position = Vector2(-524, 247)
+scale = Vector2(0.539063, 7.29688)
+
+[node name="Wall7" parent="Walls" instance=ExtResource("2_xxalw")]
+position = Vector2(1204, 267.5)
+scale = Vector2(0.539063, 7.67969)

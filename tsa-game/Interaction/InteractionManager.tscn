@@ -1,0 +1,3 @@
+[gd_scene format=3 uid="uid://bg2lgho03kfaa"]
+
+[node name="InteractionManager" type="Area2D"]
