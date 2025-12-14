@@ -1,0 +1,77 @@
+[gd_scene load_steps=3 format=3 uid="uid://dmsr3qabgyvxp"]
+
+[ext_resource type="Texture2D" uid="uid://bjvm20rp3ln4q" path="res://button.svg" id="1_onc8m"]
+[ext_resource type="FontFile" uid="uid://bp7kvhw21myfs" path="res://PressStart2P-Regular.ttf" id="2_e6quo"]
+
+[node name="inGameUI" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="fullMenu" type="MarginContainer" parent="."]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="charMenu" type="MarginContainer" parent="fullMenu"]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+
+[node name="charMenuFrFr" type="VBoxContainer" parent="fullMenu/charMenu"]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+
+[node name="NinePatchRect" type="NinePatchRect" parent="fullMenu/charMenu/charMenuFrFr"]
+custom_minimum_size = Vector2(500, 100)
+layout_mode = 2
+texture = ExtResource("1_onc8m")
+region_rect = Rect2(0, 0, 123, 123)
+patch_margin_left = 15
+patch_margin_top = 15
+patch_margin_right = 15
+patch_margin_bottom = 15
+
+[node name="MarginContainer" type="MarginContainer" parent="fullMenu/charMenu/charMenuFrFr/NinePatchRect"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 15
+theme_override_constants/margin_top = 15
+theme_override_constants/margin_right = 15
+theme_override_constants/margin_bottom = 15
+
+[node name="HBoxContainer" type="HBoxContainer" parent="fullMenu/charMenu/charMenuFrFr/NinePatchRect/MarginContainer"]
+layout_mode = 2
+size_flags_vertical = 0
+
+[node name="Label" type="Label" parent="fullMenu/charMenu/charMenuFrFr/NinePatchRect/MarginContainer/HBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_e6quo")
+text = "CHARACTERNAME_16"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="fullMenu/charMenu/charMenuFrFr/NinePatchRect/MarginContainer"]
+layout_mode = 2
+size_flags_vertical = 0
+
+[node name="MarginContainer" type="MarginContainer" parent="fullMenu/charMenu/charMenuFrFr/NinePatchRect/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/margin_left = 358
+
+[node name="Label" type="Label" parent="fullMenu/charMenu/charMenuFrFr/NinePatchRect/MarginContainer/VBoxContainer/MarginContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("2_e6quo")
+text = "Lvl: 89"
+horizontal_alignment = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="fullMenu/charMenu/charMenuFrFr/NinePatchRect/MarginContainer"]
+layout_mode = 2
+theme_override_constants/margin_top = 16
